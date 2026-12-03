@@ -1,4 +1,4 @@
-const UPDATE_SUMMARY='v339: Added a Missouri Safe Haven / Safe Place newborn workflow with parent-anonymity protections, GFD chain-of-command notifications, hospital transport, abuse-reporting branch, and documentation checklist.';
+const UPDATE_SUMMARY='v340: Updated Gladstone Fire/EMS patch and app icons; clinical protocols unchanged.';
 
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 

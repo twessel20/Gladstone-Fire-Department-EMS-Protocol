@@ -7,9 +7,9 @@
   "theme_color": "#173a5e",
   "icons": [
     {
-      "src": "gfd-logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./gfd-patch.png",
+      "sizes": "1278x1230",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
