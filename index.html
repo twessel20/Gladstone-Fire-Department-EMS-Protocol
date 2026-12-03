@@ -2294,7 +2294,7 @@ async function loadPatientMedication(rxcui,fallbackName){
 }
 
 
-function ekgTrainingMenu(){return '<div class="card"><h3>Interactive Training: EKG Education</h3>'+['Axis deviation','Standard 12-lead placement','Gladstone 15-lead placement and ZOLL tracing'].map((n,i)=>'<button class="tool-launch" onclick="showEkgTraining('+i+')"><span><b>'+n+'</b><small>Educational simulation</small></span><span class="tool-chevron">›</span></button>').join('')+'</div>'}
+function ekgTrainingMenu(){return '<details class="card" style="padding:0;overflow:hidden"><summary style="cursor:pointer;padding:14px;font-weight:850;color:inherit;min-height:44px">Interactive Training <small style="font-weight:500;opacity:.75">— EKG Education</small></summary><div style="padding:0 12px 12px">'+['Axis deviation','Standard 12-lead placement','Gladstone 15-lead placement and ZOLL tracing'].map((n,i)=>'<button class="tool-launch" onclick="showEkgTraining('+i+')"><span><b>'+n+'</b><small>Educational simulation</small></span><span class="tool-chevron">›</span></button>').join('')+'</div></details>'}
 function showEkgTraining(i){
  const host=document.querySelector('#list');host.innerHTML='<button class="back" onclick="render()">‹ Back</button><div class="card" id="ekgLesson"></div>';const el=document.getElementById('ekgLesson');
  const note='<p class="tool-note">Training only. Synthetic, uncalibrated illustrations; not for diagnosis. Pending clinical validation.</p>';
